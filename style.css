@@ -28,12 +28,38 @@ header h1 {
     margin: 40px auto;
 }
 
-.controls {
+.form-section,
+.controls,
+.info-box {
     background-color: white;
-    padding: 20px;
+    padding: 24px;
     border-radius: 14px;
     margin-bottom: 30px;
     box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+.form-section h2,
+.info-box h2 {
+    margin-bottom: 15px;
+}
+
+form {
+    display: grid;
+    gap: 12px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd3dd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
 }
 
 button {
@@ -48,6 +74,24 @@ button {
 
 button:hover {
     background-color: #0a58ca;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    margin-top: 12px;
+}
+
+.delete-btn:hover {
+    background-color: #bb2d3b;
+}
+
+.details-btn {
+    background-color: #198754;
+    margin-top: 12px;
+}
+
+.details-btn:hover {
+    background-color: #146c43;
 }
 
 .cards {
@@ -74,14 +118,11 @@ button:hover {
     margin-bottom: 8px;
 }
 
-.info-box {
-    background-color: white;
-    padding: 24px;
-    border-radius: 14px;
-    margin-top: 35px;
-    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+.highlight {
+    background-color: #fff3cd;
+    border-left-color: #ffc107;
 }
 
-.info-box h2 {
-    margin-bottom: 10px;
+.info-box p {
+    line-height: 1.6;
 }

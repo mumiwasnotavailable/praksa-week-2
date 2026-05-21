@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Week 2 - Dan 1</title>
+    <title>Week 2 - Dan 2</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -13,25 +13,39 @@
 
     <header>
         <h1>Baza kompanija</h1>
-        <p>Dinamički prikaz podataka pomoću JavaScript-a</p>
+        <p>DOM manipulacija: dodavanje, brisanje i promjena sadržaja</p>
     </header>
 
     <main class="container">
 
+        <section class="form-section">
+            <h2>Dodaj novu kompaniju</h2>
+
+            <form id="formaKompanije">
+                <input type="text" id="naziv" placeholder="Naziv kompanije" required>
+                <input type="text" id="oblast" placeholder="Oblast, npr. IT" required>
+                <input type="text" id="grad" placeholder="Grad" required>
+                <input type="number" id="brojZaposlenih" placeholder="Broj zaposlenih" required>
+                <textarea id="opis" placeholder="Kratak opis kompanije" required></textarea>
+
+                <button type="submit">Dodaj kompaniju</button>
+            </form>
+        </section>
+
         <section class="controls">
-            <button onclick="prikaziSve()">Sve kompanije</button>
-            <button onclick="prikaziITKompanije()">Samo IT kompanije</button>
-            <button onclick="pronadjiKompaniju()">Pronađi IDK Studio</button>
+            <button id="sveBtn">Sve kompanije</button>
+            <button id="itBtn">Samo IT kompanije</button>
+            <button id="promijeniNaslovBtn">Promijeni naslov</button>
         </section>
 
         <section>
-            <h2>Lista kompanija</h2>
+            <h2 id="naslovListe">Lista kompanija</h2>
             <div id="listaKompanija" class="cards"></div>
         </section>
 
         <section class="info-box">
-            <h2>Rezultat pretrage</h2>
-            <p id="rezultat">Klikni na dugme za pretragu kompanije.</p>
+            <h2>Informacije</h2>
+            <p id="rezultat">Ovdje će se prikazivati informacije o akcijama.</p>
         </section>
 
     </main>
