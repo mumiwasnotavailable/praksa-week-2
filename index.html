@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="bs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 2 - Dan 1</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Baza kompanija</h1>
+        <p>Dinamički prikaz podataka pomoću JavaScript-a</p>
+    </header>
+
+    <main class="container">
+
+        <section class="controls">
+            <button onclick="prikaziSve()">Sve kompanije</button>
+            <button onclick="prikaziITKompanije()">Samo IT kompanije</button>
+            <button onclick="pronadjiKompaniju()">Pronađi IDK Studio</button>
+        </section>
+
+        <section>
+            <h2>Lista kompanija</h2>
+            <div id="listaKompanija" class="cards"></div>
+        </section>
+
+        <section class="info-box">
+            <h2>Rezultat pretrage</h2>
+            <p id="rezultat">Klikni na dugme za pretragu kompanije.</p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
