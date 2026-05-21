@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Week 2 - Dan 2</title>
+    <title>Week 2 - Dan 3</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
@@ -12,40 +12,25 @@
 <body>
 
     <header>
-        <h1>Baza kompanija</h1>
-        <p>DOM manipulacija: dodavanje, brisanje i promjena sadržaja</p>
+        <h1>Fetch API aplikacija</h1>
+        <p>Dohvaćanje i prikaz vanjskih podataka pomoću JavaScript-a</p>
     </header>
 
     <main class="container">
 
-        <section class="form-section">
-            <h2>Dodaj novu kompaniju</h2>
-
-            <form id="formaKompanije">
-                <input type="text" id="naziv" placeholder="Naziv kompanije" required>
-                <input type="text" id="oblast" placeholder="Oblast, npr. IT" required>
-                <input type="text" id="grad" placeholder="Grad" required>
-                <input type="number" id="brojZaposlenih" placeholder="Broj zaposlenih" required>
-                <textarea id="opis" placeholder="Kratak opis kompanije" required></textarea>
-
-                <button type="submit">Dodaj kompaniju</button>
-            </form>
-        </section>
-
         <section class="controls">
-            <button id="sveBtn">Sve kompanije</button>
-            <button id="itBtn">Samo IT kompanije</button>
-            <button id="promijeniNaslovBtn">Promijeni naslov</button>
-        </section>
-
-        <section>
-            <h2 id="naslovListe">Lista kompanija</h2>
-            <div id="listaKompanija" class="cards"></div>
+            <button id="ucitajBtn">Učitaj korisnike</button>
+            <button id="obrisiBtn">Obriši prikaz</button>
         </section>
 
         <section class="info-box">
-            <h2>Informacije</h2>
-            <p id="rezultat">Ovdje će se prikazivati informacije o akcijama.</p>
+            <h2>Status</h2>
+            <p id="status">Klikni na dugme “Učitaj korisnike” za dohvaćanje podataka.</p>
+        </section>
+
+        <section>
+            <h2>Lista korisnika</h2>
+            <div id="listaKorisnika" class="cards"></div>
         </section>
 
     </main>
